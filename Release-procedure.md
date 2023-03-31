@@ -6,9 +6,8 @@ We are using [setuptools_scm](https://github.com/pypa/setuptools_scm) to automat
 1. Merge the final PRs which will go into the release into `main`
 1. Create a new branch titled `release/<version number>`: for example `release/0.1.0`. 
 1. Go to the [releases page](https://github.com/opera-adt/dolphin/releases) and click "create a new release" (or [directly go to the new release url)](https://github.com/opera-adt/dolphin/releases/new)
-1. Title the release "v<release number>", e.g. `v0.1.0`
-1. On the "Choose a tag" option, type `v0.1.0` and (assuming that the Git tag has not already been created), click "create a new tag" which should add `Excellent! This tag will be created from the target when you publish this release.`
-<img width="703" alt="image" src="https://user-images.githubusercontent.com/8291800/229247829-de169be6-7505-4cfd-903f-2be9d08863d3.png">
+1. Title the release `v<release number>`, e.g. `v0.1.0`
+1. On the "Choose a tag" option, type `v0.1.0` and (assuming that the Git tag has not already been created), click "create a new tag" which should add `Excellent! This tag will be created from the target when you publish this release.` <img width="703" alt="image" src="https://user-images.githubusercontent.com/8291800/229247829-de169be6-7505-4cfd-903f-2be9d08863d3.png">
 1. Write notes for the release, which can be assisted using the CHANGELOG.md file. The changelog has summaries of changes following https://keepachangelog.com/en/1.1.0/ , and should have an "Unreleased" section at the top (if it hasn't already been converted to the new version number)
 1. Click "Publish release" to create the tagged release.
-  - Note- even though we created a new branch, since this branch is on the same commit as the `main` branch, the new version will be visible if you run `pip install -e dolphin` again.
+  - Note: even though we created a new branch, since this branch is on the same commit as the `main` branch, the new version will be visible if you run `pip install -e dolphin` again.
