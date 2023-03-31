@@ -3,7 +3,7 @@ We are using [setuptools_scm](https://github.com/pypa/setuptools_scm) to automat
 ## Release procedure
 
 
-1. Merge the final PRs which will go into the branch into `main`
+1. Merge the final PRs which will go into the release into `main`
 1. Create a new branch titled `release/<version number>`: for example `release/0.1.0`. 
 1. Go to the [releases page](https://github.com/opera-adt/dolphin/releases) and click "create a new release" (or [directly go to the new release url)](https://github.com/opera-adt/dolphin/releases/new)
 1. Title the release "v<release number>", e.g. `v0.1.0`
